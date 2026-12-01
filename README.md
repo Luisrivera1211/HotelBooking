@@ -8,18 +8,6 @@ En la versión de tres capas, `Business` dependía de `Data`: las entidades eran
 
 Ahora **todas las dependencias apuntan hacia adentro**, hacia el dominio.
 
-```mermaid
-flowchart TD
-    Web[HotelBooking.Web] --> Application
-    API[HotelBooking.API] --> Application
-    Web -.solo registro de servicios.-> Infrastructure
-    API -.solo registro de servicios.-> Infrastructure
-    Infrastructure["Infrastructure<br/>EF Core, repositorios, SMTP, reloj"] --> Application
-    Infrastructure --> Domain
-    Application["Application<br/>casos de uso, puertos, DTOs"] --> Domain
-    Domain["Domain<br/>entidades, objetos de valor, reglas<br/>(sin referencias)"]
-```
-
 ## Estructura
 
 | Proyecto | Contenido | Referencia a |
