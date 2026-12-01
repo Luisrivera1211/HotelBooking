@@ -1,7 +1,7 @@
 using System.Diagnostics;
-using HotelBooking.Business.DTOs.Reservation;
-using HotelBooking.Business.Interfaces;
-using HotelBooking.Data.Enums;
+using HotelBooking.Application.DTOs.Reservation;
+using HotelBooking.Application.Interfaces;
+using HotelBooking.Domain.Enums;
 using HotelBooking.Web.Helpers;
 using HotelBooking.Web.Models;
 using Microsoft.AspNetCore.Authorization;
@@ -22,7 +22,6 @@ namespace HotelBooking.Web.Controllers
             _reservationService = reservationService;
         }
 
-        // Pública: el visitante y el huésped ven la bienvenida; el personal ve el panel (como antes).
         [AllowAnonymous]
         public async Task<IActionResult> Index()
         {

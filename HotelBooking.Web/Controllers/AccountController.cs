@@ -1,5 +1,5 @@
 using System.Security.Claims;
-using HotelBooking.Business.Interfaces;
+using HotelBooking.Application.Interfaces;
 using HotelBooking.Web.Constants;
 using HotelBooking.Web.Models;
 using Microsoft.AspNetCore.Authentication;

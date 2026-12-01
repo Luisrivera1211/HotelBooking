@@ -1,6 +1,6 @@
-﻿using HotelBooking.Business.DTOs.Employee;
-using HotelBooking.Business.DTOs.Guest;
-using HotelBooking.Business.Interfaces;
+﻿using HotelBooking.Application.DTOs.Employee;
+using HotelBooking.Application.DTOs.Guest;
+using HotelBooking.Application.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
 namespace HotelBooking.API.Controllers

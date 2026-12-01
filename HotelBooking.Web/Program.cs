@@ -1,10 +1,9 @@
-using HotelBooking.Business;
-using HotelBooking.Data;
-using HotelBooking.Data.Interfaces;
+using HotelBooking.Application;
+using HotelBooking.Infrastructure;
+using HotelBooking.Application.Interfaces;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using HotelBooking.Data.Interfaces;
 using HotelBooking.Web.Helpers;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -15,8 +14,8 @@ var connectionString = builder.Configuration.GetConnectionString("DefaultConnect
 builder.Services.AddControllersWithViews(options =>
     options.Filters.Add(new AutoValidateAntiforgeryTokenAttribute()));
 
-builder.Services.AddDataDependencies(connectionString);
-builder.Services.AddBusinessDependencies();
+builder.Services.AddInfrastructure(connectionString);
+builder.Services.AddApplication();
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<ICurrentUser, CurrentUser>();
 

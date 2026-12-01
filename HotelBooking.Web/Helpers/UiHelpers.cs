@@ -1,4 +1,4 @@
-using HotelBooking.Data.Enums;
+using HotelBooking.Domain.Enums;
 
 namespace HotelBooking.Web.Helpers
 {

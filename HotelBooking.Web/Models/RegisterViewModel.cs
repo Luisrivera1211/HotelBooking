@@ -1,10 +1,10 @@
 using System.ComponentModel.DataAnnotations;
-using HotelBooking.Business.DTOs.Employee;
-using HotelBooking.Data.Enums;
+using HotelBooking.Application.DTOs.Employee;
+using HotelBooking.Domain.Enums;
 
 namespace HotelBooking.Web.Models
 {
-    
+
     public class RegisterViewModel
     {
         [Required(ErrorMessage = "El nombre es obligatorio.")]
@@ -33,12 +33,12 @@ namespace HotelBooking.Web.Models
 
         public RegisterEmployeeDto ToDto() => new()
         {
-                FullName = FullName,
-                Email = Email,
-                Password = Password,
-                ConfirmPassword = ConfirmPassword,
-                Role = Role,
-                AdminCode = AdminCode,
+            FullName = FullName,
+            Email = Email,
+            Password = Password,
+            ConfirmPassword = ConfirmPassword,
+            Role = Role,
+            AdminCode = AdminCode,
         };
     }
 }

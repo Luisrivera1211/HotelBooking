@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-using HotelBooking.Business.DTOs.Room;
+using HotelBooking.Application.DTOs.Room;
 using Microsoft.AspNetCore.Mvc.Rendering;
 
 namespace HotelBooking.Web.Models

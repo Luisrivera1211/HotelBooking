@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-using HotelBooking.Business.DTOs.Employee;
+using HotelBooking.Application.DTOs.Employee;
 
 namespace HotelBooking.Web.Models
 {

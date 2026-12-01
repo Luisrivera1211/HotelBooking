@@ -1,6 +1,6 @@
-using HotelBooking.Business.DTOs.Room;
-using HotelBooking.Business.Interfaces;
-using HotelBooking.Data.Enums;
+using HotelBooking.Application.DTOs.Room;
+using HotelBooking.Application.Interfaces;
+using HotelBooking.Domain.Enums;
 using HotelBooking.Web.Constants;
 using HotelBooking.Web.Models;
 using Microsoft.AspNetCore.Authorization;

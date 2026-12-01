@@ -1,5 +1,5 @@
-using HotelBooking.Business.DTOs.Guest;
-using HotelBooking.Business.Interfaces;
+using HotelBooking.Application.DTOs.Guest;
+using HotelBooking.Application.Interfaces;
 using HotelBooking.Web.Constants;
 using HotelBooking.Web.Models;
 using Microsoft.AspNetCore.Authorization;

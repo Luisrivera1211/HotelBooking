@@ -1,5 +1,5 @@
-using HotelBooking.Business.DTOs.Reservation;
-using HotelBooking.Business.Interfaces;
+using HotelBooking.Application.DTOs.Reservation;
+using HotelBooking.Application.Interfaces;
 using HotelBooking.Web.Constants;
 using HotelBooking.Web.Helpers;
 using HotelBooking.Web.Models;
@@ -221,7 +221,7 @@ namespace HotelBooking.Web.Controllers
             return View("Edit", dto);
         }
 
-        private static string RoomLabel(HotelBooking.Business.DTOs.Room.RoomDto r) =>
+        private static string RoomLabel(HotelBooking.Application.DTOs.Room.RoomDto r) =>
             $"Habitación {r.Number} · {r.RoomTypeName} · {r.RatePerNight:C}/noche";
     }
 }

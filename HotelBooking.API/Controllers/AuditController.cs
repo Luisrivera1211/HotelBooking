@@ -1,4 +1,4 @@
-﻿using HotelBooking.Business.Interfaces;
+﻿using HotelBooking.Application.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
 namespace HotelBooking.API.Controllers

@@ -1,4 +1,4 @@
-﻿using HotelBooking.Data.Interfaces;
+﻿using HotelBooking.Application.Interfaces;
 
 namespace HotelBooking.API.Helpers
 {

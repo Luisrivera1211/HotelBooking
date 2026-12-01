@@ -1,9 +1,9 @@
 using System.ComponentModel.DataAnnotations;
-using HotelBooking.Business.DTOs.Floor;
+using HotelBooking.Application.DTOs.Floor;
 
 namespace HotelBooking.Web.Models
 {
-    
+
     public class FloorFormViewModel
     {
         [Range(1, int.MaxValue, ErrorMessage = "El número de piso debe ser mayor que cero.")]
@@ -14,8 +14,8 @@ namespace HotelBooking.Web.Models
 
         public CreateFloorDto ToDto() => new()
         {
-                Number = Number,
-                BlockId = BlockId,
+            Number = Number,
+            BlockId = BlockId,
         };
     }
 }

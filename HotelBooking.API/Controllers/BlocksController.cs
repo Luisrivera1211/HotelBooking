@@ -1,5 +1,5 @@
-﻿using HotelBooking.Business.DTOs.Block;
-using HotelBooking.Business.Interfaces;
+﻿using HotelBooking.Application.DTOs.Block;
+using HotelBooking.Application.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
 namespace HotelBooking.API.Controllers

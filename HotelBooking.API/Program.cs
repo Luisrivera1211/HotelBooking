@@ -1,16 +1,16 @@
 using System.Text.Json.Serialization;
 using HotelBooking.API.Helpers;
-using HotelBooking.Business;
-using HotelBooking.Data;
-using HotelBooking.Data.Interfaces;
+using HotelBooking.Application;
+using HotelBooking.Infrastructure;
+using HotelBooking.Application.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException("Falta ConnectionStrings:DefaultConnection en appsettings.");
 
-builder.Services.AddDataDependencies(connectionString);
-builder.Services.AddBusinessDependencies();
+builder.Services.AddInfrastructure(connectionString);
+builder.Services.AddApplication();
 
 builder.Services.AddScoped<ICurrentUser, ApiCurrentUser>();
 

@@ -1,5 +1,5 @@
-﻿using HotelBooking.Business.Interfaces;
-using HotelBooking.Data.Enums;
+﻿using HotelBooking.Application.Interfaces;
+using HotelBooking.Domain.Enums;
 using Microsoft.AspNetCore.Mvc;
 
 namespace HotelBooking.API.Controllers

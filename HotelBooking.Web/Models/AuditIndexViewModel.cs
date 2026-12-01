@@ -1,4 +1,4 @@
-﻿using HotelBooking.Business.DTOs.Audit;
+﻿using HotelBooking.Application.DTOs.Audit;
 
 namespace HotelBooking.Web.Models
 {

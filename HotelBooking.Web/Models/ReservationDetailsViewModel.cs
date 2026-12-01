@@ -1,6 +1,6 @@
-using HotelBooking.Business.DTOs.Audit;
-using HotelBooking.Business.DTOs.Notification;
-using HotelBooking.Business.DTOs.Reservation;
+using HotelBooking.Application.DTOs.Audit;
+using HotelBooking.Application.DTOs.Notification;
+using HotelBooking.Application.DTOs.Reservation;
 
 namespace HotelBooking.Web.Models
 {

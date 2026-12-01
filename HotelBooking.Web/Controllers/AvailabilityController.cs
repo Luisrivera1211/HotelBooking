@@ -1,5 +1,5 @@
-using HotelBooking.Business.DTOs.Availability;
-using HotelBooking.Business.Interfaces;
+using HotelBooking.Application.DTOs.Availability;
+using HotelBooking.Application.Interfaces;
 using HotelBooking.Web.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -47,7 +47,7 @@ namespace HotelBooking.Web.Controllers
             return await BuildView(search, result.Data);
         }
 
-        private async Task<IActionResult> BuildView(AvailabilitySearchViewModel search, List<HotelBooking.Business.DTOs.Room.RoomDto>? rooms)
+        private async Task<IActionResult> BuildView(AvailabilitySearchViewModel search, List<HotelBooking.Application.DTOs.Room.RoomDto>? rooms)
         {
             var hotels = await _hotelService.GetAllAsync();
             if (!hotels.Success)

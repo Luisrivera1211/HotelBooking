@@ -1,5 +1,5 @@
-using HotelBooking.Business.DTOs.Hotels;
-using HotelBooking.Business.DTOs.Room;
+using HotelBooking.Application.DTOs.Hotels;
+using HotelBooking.Application.DTOs.Room;
 
 namespace HotelBooking.Web.Models
 {

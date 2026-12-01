@@ -1,4 +1,4 @@
-using HotelBooking.Data.Results;
+using HotelBooking.Application.Results;
 using Microsoft.AspNetCore.Mvc;
 
 namespace HotelBooking.Web.Controllers
@@ -6,7 +6,7 @@ namespace HotelBooking.Web.Controllers
     public abstract class AppController : Controller
     {
         protected void FlashOk(string message) => TempData["Ok"] = message;
-        protected void FlashError(string message) => TempData["Error"] = message;   
+        protected void FlashError(string message) => TempData["Error"] = message;
         public const string PageErrorKey = "PageError";
         protected void ShowError(string message) => ModelState.AddModelError(PageErrorKey, message);
         protected IActionResult RedirectError(string message, string action, string? controller = null, object? routeValues = null)
